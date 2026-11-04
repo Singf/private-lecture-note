@@ -1,0 +1,12 @@
+# torch 는 GPU(CUDA) 버전을 먼저 따로 설치합니다. 실행 방법은 README 를 보세요
+transformers>=5.19
+fastapi>=0.141
+uvicorn[standard]
+python-multipart
+pydantic>=2.13
+streamlit>=1.64
+requests
+httpx
+numpy
+jiwer
+ipykernel

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 강의 녹음 원본과 그 받아쓰기는 올리지 않습니다 (저작권·녹음 동의)
+samples/
+eval/reference.txt
+eval/hyp_*.txt
+*.mp3
+*.wav
+*.m4a
